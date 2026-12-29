@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rakshithediga.example/sitemap.xml
+Sitemap: https://rakshithediga.vercel.app/sitemap.xml
